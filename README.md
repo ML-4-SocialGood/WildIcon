@@ -15,8 +15,10 @@
 <p>School of Computer Science, University of Auckland</p>
 
 <p>
+<a href="https://ml-4-socialgood.github.io/WildIcon/"><img src="assets/badges/project-page.svg" alt="Project Page"></a>
 <a href="https://openreview.net/forum?id=Twfrs5sTBH"><img src="assets/badges/neurips-2026.svg" alt="NeurIPS 2026 Paper"></a>
 <a href="annotations/"><img src="https://img.shields.io/badge/WildlifeVid-Annotations-1A7A4A?style=for-the-badge" alt="WildlifeVid annotations"></a>
+<br>
 <a href="LICENSE"><img src="https://img.shields.io/badge/Code-LGPL%203.0%20or%20later-2F6DB5?style=for-the-badge&logo=gnu&logoColor=white" alt="Code license: LGPL 3.0 or later"></a>
 <a href="annotations/README.md"><img src="https://img.shields.io/badge/Data-CC%20BY%204.0-EF9421?style=for-the-badge&logo=creativecommons&logoColor=white" alt="Original annotation contributions: CC BY 4.0"></a>
 </p>
