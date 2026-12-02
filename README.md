@@ -423,11 +423,13 @@ python /path/to/WildIcon/evaluation/compute_fvd.py \
 If you find WildIcon or WildlifeVid useful in your research, please cite:
 
 ```bibtex
-@inproceedings{li2026wildicon,
-  title     = {Generating the Wild: Individual-Consistent Image-to-Video Generation for Wildlife},
-  author    = {Li, Yuzhuo and Zhao, Di and Zhang, Xinyu and Wilson, Daniel and Koh, Yun Sing},
-  booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026}
+@inproceedings{
+li2026generating,
+title={Generating the Wild: Individual-Consistent Image-to-Video Generation for Wildlife},
+author={Yuzhuo Li and Di Zhao and Xinyu Zhang and Daniel Wilson and Yun Sing Koh},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=Twfrs5sTBH}
 }
 ```
 
